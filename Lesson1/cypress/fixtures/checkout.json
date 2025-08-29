@@ -1,0 +1,9 @@
+{
+    "shoppers": {
+        "shopper1": {
+            "firstName": "Teodora",
+            "lastName": "Jovcheska",
+            "postalCode": "1000"
+        }
+    }
+}

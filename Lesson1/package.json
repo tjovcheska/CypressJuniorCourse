@@ -1,0 +1,21 @@
+{
+  "name": "lesson1",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "clean:reports": "rimraf cypress/reports/ && rimraf cypress/screenshots/ && rimraf cypress/videos/",
+    "pretest": "npm run clean:reports",
+    "test": "cypress run",
+    "posttest": "npm run generate:report",
+    "generate:report": "merge cypress/reports/mocha/mochawesome.json -o cypress/reports --charts --reportPageTitle 'SauceDemo Tests reports'"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "cypress": "^15.0.0",
+    "cypress-mochawesome-reporter": "^4.0.2",
+    "rimraf": "^6.0.1"
+  }
+}
